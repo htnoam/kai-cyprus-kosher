@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Mariage casher à Chypre sur une plage privée : traiteur casher, rabbin, surveillant de cacheroute. Organisation complète en français par KAI Events.">
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Mariage casher à Chypre | KAI Events</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&amp;family=Assistant:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+/* Layout: full-bleed sunset hero, then a single calm column of sections on limestone, calculator as the one raised object */
+:root{
+  --bg:#F2F3EE; --surface:#FBFBF8; --ink:#1E2A23; --muted:#5B655E; --line:#D7DCD1;
+  --accent:#8C6A2C; --accent-ink:#FFFFFF; --sage:#61775A; --hero-ink:#FFFFFF; --wa:#1F8F4E; --sage-soft2:#E4E9DF;
+  --display:"Frank Ruhl Libre", "Times New Roman", serif;
+  --body:"Assistant", "Segoe UI", system-ui, sans-serif;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#121815; --surface:#1A221D; --ink:#E7EBE3; --muted:#A1ABA2; --line:#2C3730;
+  --accent:#D0AB66; --accent-ink:#1A1408; --sage:#93AB89; --wa:#2BA866; --sage-soft2:#223027; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#121815; --surface:#1A221D; --ink:#E7EBE3; --muted:#A1ABA2; --line:#2C3730;
+  --accent:#D0AB66; --accent-ink:#1A1408; --sage:#93AB89; --wa:#2BA866; --sage-soft2:#223027; color-scheme:dark }
+
+html[data-lang="he"] [data-l="en"], html[data-lang="en"] [data-l="he"], html:not([data-lang]) [data-l="en"]{display:none!important}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:20px}
+
+/* top bar */
+.bar{position:absolute;inset-inline:0;top:0;z-index:5;padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+.logo{font-family:var(--body);font-weight:300;letter-spacing:.18em;font-size:18px;color:var(--hero-ink);text-decoration:none}
+.lang{display:flex;border:1px solid rgba(255,255,255,.55);border-radius:999px;overflow:hidden;background:rgba(20,25,20,.25);backdrop-filter:blur(6px)}
+.lang button{all:unset;cursor:pointer;padding:6px 14px;font-size:14px;color:#fff;letter-spacing:.04em}
+.lang button[aria-pressed="true"]{background:#fff;color:#1E2A23;font-weight:600}
+
+/* hero */
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;color:var(--hero-ink);
+  background:#2b2a1e url("hero.jpg") center 70%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,12,.45) 0%,rgba(15,18,12,0) 30%,rgba(15,18,12,.15) 55%,rgba(15,18,12,.78) 100%)}
+.hero-img{display:none}
+@media (min-width:900px){
+  .hero{background:var(--ink);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:stretch;min-height:min(88vh,780px)}
+  .hero::before{display:none}
+  .hero .wrap{grid-column:1;grid-row:1;align-self:center;padding-block:110px 64px!important;max-width:640px;margin:0;margin-inline-start:max(20px,calc((100vw - 1080px)/2 + 20px));padding-inline:0 40px}
+  .hero-img{display:block;grid-column:2;grid-row:1;width:100%;height:0;min-height:100%;object-fit:cover;object-position:center 40%}
+  .hero .wrap h1{font-size:clamp(36px,3.6vw,56px);max-width:16ch}
+}
+.hero .wrap{position:relative;padding-block:120px 56px;width:100%}
+.eyebrow{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;opacity:.92}
+.hero h1{font-size:clamp(40px,7vw,78px);font-weight:300;margin-block:14px 18px;max-width:14ch}
+.hero p.lede{font-size:clamp(17px,2.1vw,20px);max-width:52ch;opacity:.95}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font:600 16px/1 var(--body);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .15s, background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+@media (max-width:899px){.hero h1,.hero p.lede,.hero .eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.55)}}
+@media (min-width:900px){.hero p.lede{max-width:44ch}}
+.hero-cta{padding:16px 30px;font-size:17px;box-shadow:0 12px 28px -14px rgba(0,0,0,.6)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-outline{border-color:var(--line);color:var(--ink);background:transparent}
+
+/* sections */
+section.s{padding-block:clamp(56px,9vw,96px)}
+.s + .s{border-top:1px solid var(--line)}
+.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);font-weight:700;margin-bottom:12px}
+.s h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:22px}
+.prose{max-width:64ch;display:grid;gap:14px;color:var(--ink)}
+.prose p.muted{color:var(--muted)}
+
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.two > *{min-width:0}
+.photo{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;max-width:100%}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:820px){.two{grid-template-columns:1fr}.photo{aspect-ratio:4/3}}
+
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:40px}
+.unit{display:grid;gap:8px;align-content:start;padding-top:16px;border-top:2px solid var(--ink)}
+.unit h3{font-family:var(--body);font-weight:700;font-size:18px}
+.unit-meta{font-size:14px;color:var(--sage);font-weight:600;font-variant-numeric:tabular-nums}
+.unit p:not(.unit-meta){color:var(--muted);font-size:15.5px}
+.menu-body h3{font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin:6px 0 2px;column-span:all}
+.menu-note{padding:0 22px;color:var(--muted);font-size:15px}
+/* days */
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:32px}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px 24px;display:grid;gap:14px;align-content:start;min-width:0}
+.day-num{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.day h3{font-size:26px;font-family:var(--display);font-weight:400}
+.day ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.day li{padding-inline-start:18px;position:relative;line-height:1.5}
+.day li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--sage)}
+.day li small{display:block;color:var(--muted);font-size:14.5px}
+.days-all{margin-top:20px;padding:18px 24px;border:1px dashed var(--line);border-radius:var(--radius);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
+.days-all b{font-weight:700;color:var(--sage)}
+.days-all span{color:var(--muted)}
+.days-add{margin-top:16px;padding:16px 22px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);border-inline-start:3px solid var(--accent)}
+.days-add b{font-weight:700;margin-inline-end:6px}
+.days-add > span{color:var(--muted)}
+.days-note{margin-top:14px;font-size:14.5px;color:var(--muted)}
+.days-note + details.menu{margin-top:32px}
+/* faq */
+.faq{margin-top:28px;border-top:1px solid var(--line);max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;font-weight:600;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--accent);flex:none;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding-bottom:20px;color:var(--muted);max-width:64ch}
+@media (prefers-reduced-motion: reduce){.faq summary::after{transition:none}}
+/* timeline */
+.tl{position:relative;display:grid;max-width:760px;margin-top:36px}
+.tl::before{content:"";position:absolute;inset-block:22px 22px;inset-inline-start:21px;width:1px;background:var(--line)}
+.tl-item{display:grid;grid-template-columns:44px 1fr;gap:18px;padding-block:14px;position:relative}
+.tl-item > div{min-width:0}
+.tl-dot{width:44px;height:44px;border-radius:50%;background:var(--bg);border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font:500 20px/1 var(--display);position:relative}
+.tl-item h3{font:700 19px/1.3 var(--body);margin-top:8px}
+.tl-item p{color:var(--muted);margin-top:4px}
+/* menus (tabs + card) */
+.mn{margin-top:40px}
+.mn-title{font-family:var(--display);font-weight:400;font-size:clamp(24px,3.2vw,32px);margin-bottom:8px}
+.mn-lead{color:var(--muted);max-width:62ch;margin-bottom:22px;font-size:15.5px}
+.mn-tabs{display:flex;justify-content:center}
+.mn-seg{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);margin-bottom:22px;flex-wrap:wrap;justify-content:center}
+.mn-seg button{all:unset;cursor:pointer;padding:9px 18px;border-radius:999px;font-weight:600;color:var(--muted)}
+.mn-seg button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.mn-seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mn-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,4vw,44px);max-width:640px;margin-inline:auto;text-align:center}
+.mn-card h3{font-family:var(--display);font-weight:400;font-size:30px;margin-bottom:4px}
+.mn-sub{color:var(--muted);font-size:14px}
+.mn-course{margin-top:22px}
+.mn-course h4{font:700 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--sage);display:flex;align-items:center;gap:14px;justify-content:center;margin:0 0 10px}
+html[data-lang="he"] .mn-course h4{letter-spacing:.04em;font-size:13px}
+.mn-course h4::before,.mn-course h4::after{content:"";height:1px;width:40px;background:var(--line)}
+.mn-course ul{margin:0;padding:0;list-style:none}
+.mn-course li{padding-block:3px}
+.mn-v{display:inline-block;font:700 10px/1 var(--body);letter-spacing:.06em;color:var(--sage);border:1px solid var(--sage);border-radius:999px;padding:3px 6px;margin-inline-start:6px;vertical-align:2px}
+.mn-extra{color:var(--accent);font-size:12px;font-weight:700;margin-inline-start:6px}
+.mn-legend{text-align:center;color:var(--muted);font-size:14px;margin-top:14px}
+/* accommodation cards (compact, swipe on phones) */
+.ux{margin-top:40px}
+.ux-note{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+.ux-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ux-card{border-top:2px solid var(--ink);padding-top:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.ux-size{font:300 34px/1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.ux-size small{font-size:16px;margin-inline-start:3px}
+.ux-card h3{font:700 18px/1.3 var(--body)}
+.ux-tags{display:flex;flex-wrap:wrap;gap:6px}
+.ux-tag{font-size:13px;font-weight:700;border-radius:999px;padding:4px 11px;background:var(--surface);color:var(--muted);border:1px solid var(--line)}
+.ux-tag.inc{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.ux-specs{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.ux-specs li{display:flex;justify-content:space-between;gap:12px;padding-block:8px;border-bottom:1px solid var(--line);font-size:15px}
+.ux-specs li span:first-child{color:var(--muted)}
+.ux-specs li span:last-child{font-weight:600;text-align:end}
+@media (max-width:760px){
+  .ux-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px}
+  .ux-card{flex:0 0 80%;scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--ink);border-radius:0 0 12px 12px;padding:16px 16px 12px}
+}
+/* stay: who stays where */
+.stay{margin-top:40px;display:grid;gap:16px}
+.stay-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stay-card{border-radius:var(--radius);padding:clamp(22px,3vw,32px);display:grid;gap:10px;align-content:start;min-width:0;background:var(--surface);border:1px solid var(--line)}
+.stay-card.couple{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stay-who{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.stay-who > span:first-child{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--sage)}
+.stay-card.couple .stay-who > span:first-child{color:var(--accent)}
+.stay-inc{font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--accent);color:var(--accent-ink)}
+.stay-card h3{font-family:var(--display);font-weight:400;font-size:clamp(24px,2.6vw,30px)}
+.stay-facts{font-size:15px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.stay-card.couple .stay-facts{color:color-mix(in srgb,var(--bg) 72%,transparent)}
+.stay-card p.d{color:var(--muted)}
+.stay-card.couple p.d{color:color-mix(in srgb,var(--bg) 85%,transparent)}
+.stay-up{border:1px dashed var(--line);border-radius:var(--radius);padding:16px 22px;display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline}
+.stay-up b{font-weight:700;color:var(--ink)}
+.stay-up span{color:var(--muted);font-size:15.5px}
+.stay-up span strong{color:var(--ink);font-weight:600}
+html[data-lang="he"] .stay-who > span:first-child{letter-spacing:.04em}
+@media (max-width:760px){.stay-pair{grid-template-columns:1fr}}
+/* calculator additions */
+.calc-intro{font-family:var(--display);font-size:clamp(18px,2.1vw,22px);line-height:1.45;color:var(--muted);max-width:52ch;margin:-8px 0 12px}
+.calc-out .calc-enquire{width:100%;padding:17px 22px;font-size:17px;min-height:56px;box-shadow:0 12px 28px -14px rgba(0,0,0,.6)}
+.btn-quiet{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 35%,transparent)}
+.calc-out .btn-quiet{width:100%}
+.calc-disclaimer{margin-top:16px;font-size:14px;line-height:1.5;color:var(--muted);max-width:70ch}
+.contact-sel{margin-top:16px;display:inline-block;padding:10px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-weight:600;font-variant-numeric:tabular-nums}
+@media (max-width:820px){
+  .calc-out{padding:28px 22px}
+  .calc-out .total{font-size:clamp(52px,15vw,64px)}
+  .calc-in{padding:24px 22px;gap:18px}
+  .stepper button{width:56px;height:56px;font-size:26px}
+  .stepper input{height:60px;font-size:34px}
+  input[type=range]{height:32px}
+}
+/* enquiry form */
+.ef[hidden],.ef-done[hidden],.ef-error[hidden],.contact-sel[hidden]{display:none!important}
+.ef{margin-top:24px;max-width:820px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3.5vw,32px);display:grid;gap:18px}
+.ef-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.ef-field{display:grid;gap:6px;min-width:0}
+.ef-wide{grid-column:1/-1}
+.ef label{font-size:14.5px;font-weight:600}
+.ef .req{color:var(--accent)}
+.ef .opt{font-weight:400;color:var(--muted)}
+.ef input,.ef select,.ef textarea{width:100%;min-width:0;font:400 16px/1.4 var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:13px 14px;min-height:50px}
+.ef textarea{resize:vertical;min-height:110px}
+.ef input:focus,.ef select:focus,.ef textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.ef [aria-invalid="true"]{border-color:#B3261E}
+.ef-msg{font-size:13.5px;color:#B3261E}
+.ef-submit{justify-self:start;padding:16px 30px;font-size:17px;min-height:54px}
+.ef-submit[disabled]{opacity:.7;cursor:progress}
+.ef-error{color:#B3261E;font-weight:600;font-size:15px}
+.ef-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ef-done{margin-top:24px;max-width:820px;background:var(--surface);border:1px solid var(--line);border-inline-start:3px solid var(--accent);border-radius:var(--radius);padding:24px 26px;font-family:var(--display);font-size:clamp(20px,2.4vw,24px);line-height:1.4}
+.contact-alt{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:22px;color:var(--muted);font-size:15px}
+.contact-alt .btn{padding:10px 18px;font-size:14.5px}
+.contact-alt .btn svg{width:17px;height:17px}
+@media (max-width:640px){.ef-grid{grid-template-columns:1fr}.ef-submit{justify-self:stretch;width:100%}}
+/* contact */
+.contact-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.contact-row .btn{padding:14px 26px;font-size:16px}
+.contact-row .btn svg{width:20px;height:20px}
+.contact-mail{margin-top:12px;font-size:14px;color:var(--muted);direction:ltr;unicode-bidi:isolate}
+html[data-lang="he"] .contact-mail{text-align:right}
+.wa-float{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:var(--wa);color:#fff;font:700 15px/1 var(--body);text-decoration:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}
+.wa-float:hover{filter:brightness(1.05)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px;max-width:820px}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:12px;align-content:start;min-width:0}
+.contact-card .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sage-soft2);color:var(--sage)}
+.contact-card h3{font:700 19px/1.3 var(--body)}
+.contact-card .val{font-size:18px;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;word-break:break-all}
+html[data-lang="he"] .contact-card .val{text-align:right}
+.contact-card .row{display:flex;flex-wrap:wrap;gap:10px}
+.btn-wa{background:var(--wa);color:#fff}
+.contact-toast{font-size:14px;color:var(--accent);min-height:1.3em}
+@media (max-width:640px){.contact-grid{grid-template-columns:1fr}}
+/* process */
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 24px;counter-reset:st}
+@media (max-width:900px){.steps{grid-template-columns:1fr;gap:22px}.steps > li{grid-template-columns:44px 1fr;column-gap:14px}.steps > li::before{grid-row:span 2}}
+.steps > li{counter-increment:st;display:grid;gap:8px;align-content:start;padding-top:16px;border-top:2px solid var(--ink)}
+.steps > li::before{content:counter(st);font-family:var(--display);font-size:30px;color:var(--accent);line-height:1}
+.steps h3{font-family:var(--body);font-weight:700;font-size:18px}
+.steps ul{margin:0;padding-inline-start:18px;color:var(--muted);font-size:15.5px;display:grid;gap:4px}
+
+/* included */
+.inc + details.menu{margin-top:32px}
+.inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 48px;margin-top:28px}
+.inc-item{display:grid;grid-template-columns:120px 1fr;gap:16px;padding-block:20px;border-bottom:1px solid var(--line)}
+.inc-item > *{min-width:0}
+.inc-item h3{font-family:var(--body);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sage);padding-top:3px}
+.inc-item ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.inc-item li{padding-inline-start:16px;position:relative}
+.inc-item li::before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:6px;height:1px;background:var(--accent)}
+@media (max-width:480px){.inc-item{grid-template-columns:1fr;gap:8px}}
+
+details.menu{margin-top:16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+details.menu summary{cursor:pointer;padding:18px 22px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.menu summary::after{content:"+";font-size:22px;line-height:1;color:var(--accent)}
+details.menu[open] summary::after{content:"–"}
+.menu-body{padding:4px 22px 24px;columns:2 300px;column-gap:40px;direction:ltr;text-align:left;font-size:15px;color:var(--muted)}
+.menu-body h4{font-family:var(--display);font-weight:500;font-size:17px;color:var(--ink);margin:18px 0 6px;break-after:avoid}
+.menu-body p{margin-bottom:5px;break-inside:avoid}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:32px;box-shadow:0 30px 60px -40px rgba(30,42,35,.45)}
+.calc > *{min-width:0}
+.calc-in{padding:clamp(24px,4vw,44px);display:grid;gap:22px;align-content:start}
+.calc-out{padding:clamp(24px,4vw,44px);background:var(--ink);color:var(--bg);display:grid;gap:18px;align-content:start}
+@media (max-width:820px){.calc{grid-template-columns:1fr}}
+.field-label{font-weight:700;font-size:15px;letter-spacing:.04em}
+.stepper{display:flex;align-items:center;gap:10px}
+.stepper button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+.stepper button:hover{border-color:var(--accent)}
+.stepper input{width:100%;min-width:0;height:56px;text-align:center;font:400 32px/1 var(--display);border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.cap-note{margin-top:-6px}
+.cap-note a{color:var(--accent);font-weight:600}
+.range-ends{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:-14px}
+.hint{font-size:14px;color:var(--muted)}
+.hint.warn{color:var(--accent)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.fact{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;background:var(--bg)}
+.fact b{display:block;font-family:var(--display);font-weight:500;font-size:24px;font-variant-numeric:tabular-nums}
+.fact span{font-size:13px;color:var(--muted)}
+.out-label{font-size:13px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;font-weight:600}
+.total{font-family:var(--display);font-weight:300;font-size:clamp(46px,7vw,68px);line-height:1;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+html[data-lang="he"] .total{text-align:right}
+.lines{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.18)}
+:root[data-theme="dark"] .lines, .lines{border-color:color-mix(in srgb,var(--bg) 22%,transparent)}
+.line{display:flex;justify-content:space-between;gap:16px;padding-block:10px;border-bottom:1px solid color-mix(in srgb,var(--bg) 22%,transparent);font-size:15.5px}
+.line span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.calc-out .btn-primary{width:100%;margin-top:4px}
+.calc-out .small{font-size:13.5px;opacity:.75}
+.toast{font-size:14px;color:var(--accent);min-height:1.4em}
+.calc-out .toast{color:var(--accent)}
+
+/* notes */
+.notes{margin:24px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 40px;color:var(--muted);font-size:15.5px}
+.notes li{padding-block:10px;border-bottom:1px solid var(--line)}
+
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);display:block;max-width:100%}
+@media (max-width:640px){.gallery{grid-template-columns:1fr}}
+
+footer{padding-block:40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer .logo{color:var(--ink)}
+
+/* ===== lean preview additions ===== */
+.lean-lead{color:var(--muted);max-width:60ch;font-size:17px;margin:-8px 0 0}
+.stay-pair{margin-top:28px}
+.stay-up-line{margin-top:12px;color:var(--muted);font-size:15px}
+.menus-more{margin-top:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.menus-more>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;font-weight:600}
+.menus-more>summary::-webkit-details-marker{display:none}
+.menus-more>summary::after{content:"+";font-size:22px;line-height:1;color:var(--accent)}
+.menus-more[open]>summary::after{content:"–"}
+.menus-more .mn{margin-top:0;padding:0 18px 22px}
+.gallery3{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;margin-top:28px}
+.gallery3 img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);display:block}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr 1fr}.gallery3 img:first-child{grid-column:1/-1;aspect-ratio:4/3}}
+.about-line{max-width:64ch;margin:6px 0 4px;font-family:var(--display);font-size:clamp(19px,2.2vw,23px);line-height:1.45}
+.lines .line span:last-child#rooms{white-space:normal;text-align:end}
+.stay-opt{border:0;margin:0;padding:0;display:grid;gap:8px;min-width:0}
+.stay-opt legend{padding:0;margin-bottom:8px}
+.stay-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.stay-seg label{position:relative;display:block;cursor:pointer}
+.stay-seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.stay-seg span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;min-height:64px;padding:10px 10px;border-radius:10px;line-height:1.25;color:var(--muted)}
+.stay-seg b{font-weight:700;font-size:14.5px}
+.stay-seg small{font-size:12.5px;opacity:.85}
+.stay-seg em{font-style:normal}
+.stay-seg input:checked + span{background:var(--ink);color:var(--bg)}
+.stay-seg input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+.price-sub{margin-top:-6px;font-size:14.5px;opacity:.85}
+.price-sub[hidden]{display:none!important}
+.calc-note{font-size:13.5px;opacity:.75}
+.m-cta{display:none}
+@media (max-width:760px){
+  .wa-float{display:none}
+  .m-cta{display:flex;position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:20;justify-content:center;align-items:center;min-height:52px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:700 16px/1 var(--body);text-decoration:none;box-shadow:0 12px 28px -12px rgba(0,0,0,.55);transition:opacity .2s, transform .2s}
+  .m-cta.off{opacity:0;transform:translateY(20px);pointer-events:none}
+}
+@media (prefers-reduced-motion: reduce){.m-cta{transition:none}}
+
+/* ===== structured preview: brochure-style system ===== */
+@media (max-width:899px){.hero{background-image:url("img/hero.jpg");background-position:center 45%}}
+:root{--bg:#F6F2EA;--surface:#FFFDF8;--line:#E3DCCD}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121815;--surface:#1A221D;--line:#2C3730}}
+:root[data-theme="dark"]{--bg:#121815;--surface:#1A221D;--line:#2C3730}
+section.s{padding-block:clamp(64px,9vw,104px)}
+.s + .s{border-top:0}
+.sh{text-align:center;max-width:680px;margin:0 auto clamp(28px,4vw,44px)}
+.sh .kicker{margin-bottom:10px}
+.sh h2{margin-bottom:0}
+.sh .rule{width:48px;height:1px;background:var(--accent);margin:18px auto}
+.sh p{color:var(--muted);font-size:17px;max-width:56ch;margin-inline:auto}
+.alt{background:var(--surface)}
+/* nav */
+.nav{display:flex;gap:22px;font-size:14px;letter-spacing:.06em}
+.nav a{color:#fff;text-decoration:none;opacity:.9}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:999px){.nav{display:none}}
+@media (min-width:900px){
+  .bar .wrap{max-width:none;padding-inline:max(20px,calc((100vw - 1080px)/2 + 20px)) 36px}
+  .nav a{text-shadow:0 1px 10px rgba(0,0,0,.45)}
+}
+@media (min-width:900px) and (max-width:1200px){.nav{gap:16px;font-size:13.5px}}
+/* sticky menu (computers) */
+@media (min-width:1000px){
+  html{scroll-padding-top:72px}
+  .bar{position:fixed;transition:background-color .25s, box-shadow .25s}
+  .bar .wrap{transition:padding .25s}
+  .bar.stuck{background:var(--ink);box-shadow:0 8px 24px -16px rgba(0,0,0,.6)}
+  .bar.stuck .wrap{padding-block:14px}
+  .bar.stuck .nav a{text-shadow:none}
+  .nav a.on{opacity:1;color:var(--accent)}
+}
+@media (prefers-reduced-motion: reduce){.bar,.bar .wrap{transition:none}}
+/* resort */
+.resort-img{border-radius:var(--radius);overflow:hidden;max-width:1000px;margin-inline:auto}
+.resort-img img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.facts3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1000px;margin:24px auto 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts3 div{padding:18px 14px;text-align:center;display:grid;gap:2px}
+.facts3 div + div{border-inline-start:1px solid var(--line)}
+.facts3 b{font-family:var(--display);font-weight:400;font-size:22px}
+.facts3 span{font-size:14px;color:var(--muted)}
+@media (max-width:640px){.facts3{grid-template-columns:1fr}.facts3 div + div{border-inline-start:0;border-top:1px solid var(--line)}}
+/* stay */
+.units3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.u{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.u img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.u-body{padding:20px 20px 22px;display:grid;gap:10px;align-content:start;text-align:center}
+.u-tag{justify-self:center;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.u-tag.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.u h3{font-family:var(--display);font-weight:400;font-size:24px}
+.u p{color:var(--muted);font-size:15px}
+.u ul{margin:4px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.u li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.units3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-20px;padding:0 20px 8px;scroll-padding-inline:20px}.u{flex:0 0 82%;scroll-snap-align:start}}
+.buyout{max-width:1000px;margin:24px auto 0;text-align:center;padding:16px 22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);font-size:15.5px;color:var(--muted)}
+.buyout b{color:var(--ink)}
+.buyout a{color:var(--accent);font-weight:700}
+/* wedding */
+.days3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.d{padding:24px 22px;display:grid;gap:10px;align-content:start}
+.d + .d{border-inline-start:1px solid var(--line)}
+.d .n{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.d h3{font-family:var(--display);font-weight:400;font-size:24px}
+.d ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:15.5px}
+.d li{padding-inline-start:16px;position:relative}
+.d li::before{content:"";position:absolute;inset-inline-start:0;top:.65em;width:6px;height:1px;background:var(--accent)}
+@media (max-width:760px){.days3{grid-template-columns:1fr}.d + .d{border-inline-start:0;border-top:1px solid var(--line)}}
+.photos4{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px;margin-top:28px}
+.photos4 img{width:100%;height:100%;object-fit:cover;border-radius:12px;display:block}
+.photos4 img:first-child{grid-row:span 2}
+@media (max-width:760px){.photos4{grid-template-columns:1fr 1fr;grid-template-rows:200px 150px 150px}.photos4 img:first-child{grid-column:1/-1;grid-row:auto}}
+.strip{margin-top:20px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-size:15px;color:var(--muted);text-align:center}
+.strip b{color:var(--ink)}
+.addon{margin:16px auto 0;max-width:680px;text-align:center;font-size:15px;color:var(--muted)}
+.addon b{color:var(--ink)}
+.menus-more{max-width:760px;margin:24px auto 0}
+.incl{margin-top:28px;background:var(--ink);color:var(--bg);border-radius:var(--radius);padding:clamp(24px,3.5vw,36px)}
+.incl-head{text-align:center;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:22px}
+.incl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 0}
+.incl-grid div{text-align:center;padding:4px 16px;display:grid;gap:6px;align-content:start}
+.incl-grid div:not(:nth-child(4n+1)){border-inline-start:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}
+.incl-grid b{font-family:var(--display);font-weight:400;font-size:clamp(22px,2.3vw,28px);line-height:1.15}
+.incl-grid span{font-size:15px;opacity:.9}
+.incl-grid small{font-size:13px;opacity:.7}
+@media (max-width:760px){.incl-grid{grid-template-columns:1fr 1fr;gap:22px 0}.incl-grid div:not(:nth-child(4n+1)){border-inline-start:0}.incl-grid div:nth-child(even){border-inline-start:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}}
+/* good to know */
+.gtk{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;max-width:900px;margin-inline:auto;border-top:1px solid var(--line)}
+.gtk div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:150px 1fr;gap:14px;font-size:15.5px}
+.gtk b{font-weight:700}
+.gtk span{color:var(--muted)}
+@media (max-width:760px){.gtk{grid-template-columns:1fr}.gtk div{grid-template-columns:1fr;gap:2px}}
+#calculator .calc{max-width:900px;margin-inline:auto}
+#contact .wrap > *{margin-inline:auto}
+#contact .ef,#contact .ef-done{max-width:760px}
+#contact .contact-alt{justify-content:center}
+#contact .contact-sel{display:block;width:max-content;max-width:100%}
+/* cookie consent */
+.consent{position:fixed;inset-inline:12px;bottom:12px;z-index:60;max-width:640px;margin-inline:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.18);padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:14px;line-height:1.45}
+.consent[hidden]{display:none}
+.consent p{margin:0;flex:1 1 260px}
+.consent .cb{display:flex;gap:8px}
+.consent button{font:inherit;font-weight:600;border-radius:999px;padding:8px 16px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink)}
+.consent button.ok{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap"><a class="logo" href="#top">KAI EVENTS</a>
+<nav class="nav" aria-label="Sections"><a href="#resort">Le resort</a><a href="#calculator">Prix</a><a href="#stay">Votre séjour</a><a href="#wedding">Le mariage</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<section class="hero" id="top-hero">
+<img class="hero-img" src="img/hero.jpg" alt="Les mariés sous une arche fleurie au bord de la mer">
+<div class="wrap">
+<div class="eyebrow">Mariage casher · Chypre 2027 &amp; 2028</div>
+<h1>Votre mariage casher les pieds dans le sable à Chypre</h1>
+<p class="lede">Trois jours inoubliables avec vos proches, sur une plage privée de la Méditerranée. Traiteur casher, rabbin et surveillant de cacheroute : nous nous occupons de tout.</p>
+<div class="ctas"><a class="btn btn-primary hero-cta" href="#calculator">Calculez le prix de votre mariage</a></div>
+</div>
+</section>
+
+<section class="s" id="resort">
+<div class="wrap">
+<div class="sh"><div class="kicker">Le resort</div><h2>Une plage privée sur la côte chypriote</h2><div class="rule"></div><p>Des appartements et villas de luxe autour d’une grande piscine, avec une plage privée pour la cérémonie et la fête.</p></div>
+<div class="resort-img"><img src="img/resort.jpg" alt="Vue aérienne du resort en bord de mer, de ses villas et de sa plage privée" loading="lazy"></div>
+<div class="facts3"><div><b>20 min</b><span>de l’aéroport de Larnaca</span></div><div><b>Plage privée</b><span>et grande piscine</span></div><div><b>Jusqu’à 200</b><span>invités sur la plage</span></div><div><b>Privatisation</b><span>tout le resort pour vous</span></div></div>
+</div>
+</section>
+
+<section class="s alt" id="calculator">
+<div class="wrap">
+<div class="sh"><div class="kicker">Votre prix</div><h2>Combien coûtera votre mariage ?</h2><div class="rule"></div><p>Votre mariage complet, avec traiteur casher, hébergement, animation et organisation professionnelle.</p></div>
+<div class="calc">
+<div class="calc-in">
+<fieldset class="stay-opt"><legend class="field-label">Choisissez votre formule</legend>
+<div class="stay-seg"><label><input type="radio" name="stay" id="stay-own" value="own" checked><span><b>Formule Mariage</b><small>Votre mariage et votre villa privée</small></span></label><label><input type="radio" name="stay" id="stay-in" value="in"><span><b>Mariage + hébergement des invités</b><small>Plus <em id="apts-n">17</em> appartements pour vos invités</small></span></label></div>
+</fieldset>
+<label class="field-label" for="guests">Nombre d’invités</label>
+<div class="stepper"><button aria-label="Moins d’invités" id="minus" type="button">−</button><input id="guests" inputmode="numeric" max="200" min="20" step="1" type="number" value="100"><button aria-label="Plus d’invités" id="plus" type="button">+</button></div>
+<input aria-label="Nombre d’invités" id="guests-range" max="200" min="20" step="1" type="range" value="100">
+<div class="range-ends"><span>20</span><span>200</span></div>
+<p class="hint" id="guest-hint"></p>
+<p class="hint cap-note">Les formules vont jusqu’à 200 invités. Pour plus d’invités, nous préparons un devis sur mesure. <a href="#contact">Contactez-nous.</a></p>
+</div>
+<div aria-live="polite" class="calc-out">
+<div class="out-label" id="price-label">Prix de la formule Mariage</div>
+<div class="total" id="total"></div>
+<p class="price-sub" id="price-sub">Vos invités réservent leurs propres chambres.</p>
+<div class="lines"><div class="line"><span>Invités</span><span id="count">100</span></div><div class="line"><span>Hébergement</span><span id="rooms">Villa des mariés incluse</span></div></div>
+<a class="btn btn-primary calc-enquire" href="#contact" id="enquire">Vérifier les disponibilités</a>
+<p class="calc-note">Prix indicatifs, sous réserve de disponibilité, du nombre final d’invités et des services choisis.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="s" id="stay">
+<div class="wrap">
+<div class="sh"><div class="kicker">Hébergement</div><h2>Votre séjour au bord de la mer</h2><div class="rule"></div><p>Vos invités séjournent dans des appartements de luxe. Vous deux, dans une villa vue mer avec piscine privée.</p></div>
+<div class="units3">
+<article class="u"><img src="img/apartment.jpg" alt="Appartement de luxe avec terrasse sur jardin" loading="lazy"><div class="u-body"><div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap"><span class="u-tag on">Inclus pour les invités</span></div><h3>Appartements de luxe</h3><p>Appartements spacieux avec vue sur le jardin et la piscine.</p><ul><li>3 chambres</li><li>1 douche · 2 toilettes</li><li>Environ 110 m²</li><li>Jusqu’à 6 personnes</li><li>Jardin ou balcon</li></ul></div></article>
+<article class="u"><img src="img/seaview.jpg" alt="Villas vue mer avec jardins privés" loading="lazy"><div class="u-body"><div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap"><span class="u-tag">Surclassement, sur demande</span></div><h3>Villas vue mer</h3><p>Villas avec vue latérale sur la mer et jardin privé.</p><ul><li>3 chambres</li><li>3 douches · 4 toilettes</li><li>Environ 180 m²</li><li>Jusqu’à 6 personnes</li><li>Vue latérale sur la mer</li></ul></div></article>
+<article class="u"><img src="img/poolvilla.jpg" alt="Villa avec piscine privée et terrasse" loading="lazy"><div class="u-body"><div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap"><span class="u-tag on">Incluse pour les mariés</span><span class="u-tag">Surclassement pour les invités</span></div><h3>Villas avec piscine privée</h3><p>Villas avec piscine privée et vue sur la mer.</p><ul><li>3 chambres</li><li>3 douches · 4 toilettes</li><li>Environ 200 m²</li><li>Jusqu’à 6 personnes</li><li>Piscine privée</li></ul></div></article>
+</div>
+</div>
+</section>
+
+<section class="s alt" id="wedding">
+<div class="wrap">
+<div class="sh"><div class="kicker">Le mariage</div><h2>Trois jours, entièrement casher, tout est pris en charge</h2><div class="rule"></div><p>De votre arrivée jusqu’à la dernière danse, nous organisons chaque détail, avec traiteur casher, rabbin et surveillant de cacheroute.</p></div>
+<div class="days3">
+<div class="d"><div class="n">Jour 1</div><h3>Arrivée</h3><ul><li>Transfert de groupe depuis l’aéroport</li><li>Installation dans vos appartements et votre villa</li><li>Soirée libre au resort</li></ul></div>
+<div class="d"><div class="n">Jour 2</div><h3>Le mariage</h3><ul><li>Coiffure et maquillage de la mariée</li><li>Photographe, jusqu’à 8 heures</li><li>Cérémonie sous la houppa face à la mer</li><li>Dîner casher</li><li>Boissons pendant 6 heures</li><li>DJ, musique jusqu’à 23h30</li></ul></div>
+<div class="d"><div class="n">Jour 3</div><h3>Départ</h3><ul><li>Petit-déjeuner au resort</li><li>Transfert de groupe vers l’aéroport</li></ul></div>
+</div>
+<div class="incl">
+<div class="incl-head">Inclus dans votre prix</div>
+<div class="incl-grid"><div><b>Traiteur casher</b><span>Avec rabbin et surveillant de cacheroute</span></div><div><b>2 nuits</b><span>Villa des mariés incluse. Appartements des invités inclus avec la formule Mariage + hébergement. Avec la formule Mariage, les invités réservent leurs chambres.</span></div><div><b>Petit-déjeuner</b><span>Chaque matin au resort</span></div><div><b>DJ</b><span>Pour la soirée du mariage</span></div><div><b>Photographe</b><span>Le jour du mariage, jusqu’à 8 heures</span></div><div><b>Coiffure &amp; maquillage</b><span>Pour la mariée</span></div><div><b>Décoration</b><span>Tables et cérémonie</span></div><div><b>Son &amp; lumière</b><span>Pour la cérémonie et la fête</span></div></div>
+</div>
+<div class="photos4">
+<img src="img/lights.jpg" alt="Dîner de mariage sous les guirlandes lumineuses" loading="lazy">
+<img src="img/arch.jpg" alt="Allée de cérémonie sur la plage face à la mer" loading="lazy">
+<img src="img/table.jpg" alt="Table de mariage avec des fleurs blanches" loading="lazy">
+<img src="img/beach-table.jpg" alt="Table de dîner sur la plage avec des fleurs" loading="lazy">
+<img src="img/garden.jpg" alt="Longue table dans le jardin au bord de la mer" loading="lazy">
+</div>
+<p class="addon"><b>Une équipe qui parle français.</b> Nous vous accompagnons en français, de la première question jusqu’au jour J.</p>
+</div>
+</section>
+
+<section class="s" id="contact">
+<div class="wrap">
+<div class="sh"><div class="kicker">Contact</div><h2>Organisons votre mariage casher à Chypre</h2><div class="rule"></div><p>KAI Events organise et produit des mariages à destination, avec un accompagnement personnel dès le premier jour et notre équipe présente pendant tout le séjour. Parlez-nous de votre projet.</p></div>
+<p class="contact-sel" hidden id="c-sel"></p>
+<form class="ef" id="enquiry-form" novalidate>
+<div class="ef-grid">
+<div class="ef-field"><label for="f-name">Nom complet <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+<div class="ef-field"><label for="f-email">Adresse e-mail <span class="req">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+<div class="ef-field"><label for="f-phone">Téléphone <span class="opt">(facultatif)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+33 6 12 34 56 78"></div>
+<div class="ef-field"><label for="f-year">Année du mariage <span class="opt">(facultatif)</span></label><select id="f-year" name="year"><option value="">Choisissez une année</option><option>2027</option><option>2028</option><option>Pas encore décidé</option></select></div>
+<div class="ef-field"><label for="f-date">Date souhaitée <span class="opt">(facultatif)</span></label><input id="f-date" name="date" type="date"></div>
+<div class="ef-field"><label for="f-guests">Nombre d’invités estimé <span class="req">*</span></label><input id="f-guests" name="guests" type="number" inputmode="numeric" min="1" step="1" required></div>
+<div class="ef-field"><label for="f-budget">Budget estimé <span class="opt">(facultatif)</span></label><select id="f-budget" name="budget"><option value="">Choisissez une fourchette</option><option>Moins de 30 000 €</option><option>30 000–40 000 €</option><option>40 000–50 000 €</option><option>50 000–70 000 €</option><option>Plus de 70 000 €</option><option>Pas encore décidé</option></select></div>
+<div class="ef-field ef-wide"><label for="f-message">Informations complémentaires <span class="opt">(facultatif)</span></label><textarea id="f-message" name="message" rows="4"></textarea></div>
+</div>
+<input type="hidden" id="f-calc-guests" name="calcGuests">
+<input type="hidden" id="f-calc-price" name="calcPrice">
+<input type="hidden" id="f-calc-stay" name="calcStay">
+<div class="ef-trap" aria-hidden="true"><label for="f-company">Société</label><input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+<p class="ef-error" id="ef-error" role="alert" hidden></p>
+<button class="btn btn-primary ef-submit" id="ef-submit" type="submit">Recevoir votre proposition</button>
+</form>
+<div class="ef-done" id="ef-done" role="status" hidden><p>Merci pour votre demande ! Nous avons bien reçu vos informations et vous répondrons très vite.</p></div>
+<div class="contact-alt"><span id="alt-label">Vous préférez discuter ?</span>
+<a class="btn btn-wa" href="#" id="c-wa" rel="noopener" target="_blank"><svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22"><path d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.6L5 21l4.3-2.2c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z" fill="currentColor"></path></svg><span>WhatsApp</span></a>
+<a class="btn btn-outline" href="#" id="c-mail"><svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22"><path d="M3.5 6.5h17v11h-17z M3.5 7l8.5 6.5L20.5 7" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg><span>E-mail</span></a>
+</div>
+</div>
+</section>
+</main>
+<a aria-label="WhatsApp" class="wa-float" href="#" id="wa-float" rel="noopener" target="_blank"><svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22"><path d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.6L5 21l4.3-2.2c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z" fill="currentColor"></path></svg><span>WhatsApp</span></a>
+<a class="m-cta" href="#calculator" id="m-cta">Voir le prix de votre mariage</a>
+<footer><div class="wrap"><span class="logo">KAI EVENTS</span><span>Mariages casher à Chypre</span></div></footer>
+<div class="consent" id="consent" role="dialog" aria-label="Cookies" hidden><p>Nous utilisons des cookies pour mesurer l’efficacité de nos publicités. Vous pouvez les accepter ou les refuser.</p><div class="cb"><button type="button" id="consent-no">Refuser</button><button type="button" class="ok" id="consent-yes">Accepter</button></div></div>
+<script>
+// ===== Meta Pixel: loads only after the visitor accepts cookies =====
+(function(){
+  const PIXEL_ID = "1123631364443028", KEY = "kai_cookie_consent";
+  const get = () => { try { return localStorage.getItem(KEY); } catch(e){ return null; } };
+  const set = v => { try { localStorage.setItem(KEY, v); } catch(e){} };
+  function loadPixel(){
+    if (window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq("init", PIXEL_ID); fbq("track", "PageView");
+  }
+  window.kaiTrack = (type, name, params) => { if (window.fbq) fbq(type, name, params || {}); };
+  const box = document.getElementById("consent"), c = get();
+  if (c === "yes") loadPixel(); else if (c !== "no") box.hidden = false;
+  document.getElementById("consent-yes").addEventListener("click", () => { set("yes"); box.hidden = true; loadPixel(); });
+  document.getElementById("consent-no").addEventListener("click", () => { set("no"); box.hidden = true; });
+})();
+</script>
+
+<script>
+// ===== Settings: edit these =====
+const CONFIG = {
+  // Package price for each guest count from minGuests to maxGuests (€, rounded)
+  prices: [32700,33600,33900,34300,34600,35100,35400,36300,36600,37000,37400,37800,38100,39100,39300,39800,40100,40500,40800,41900,42100,42600,42900,43200,43600,44600,44800,45300,45500,46000,46300,47100,47500,47800,48200,48500,49000,49800,50100,50500,50800,51200,51500,52400,52700,53000,53400,53800,54000,55100,55300,55800,56100,56600,57000,58000,58200,58800,59200,59600,60000,60900,61400,62000,62300,62900,63500,64400,64900,65400,65800,66400,66800,67800,68300,68800,69200,69800,70300,71300,71800,72000,72300,72600,72900,73600,73800,74100,74400,74600,75000,75800,75900,76100,76500,76700,77000,77900,78000,78200,78500,78800,79100,79900,80000,80300,80600,80800,81200,82000,82200,82600,82800,83000,83400,84100,84300,84600,84900,85100,85400,86200,86400,86700,86900,87200,87500,88300,88400,88800,89000,89200,89600,90400,90500,90800,91100,91300,91700,92500,92700,93000,93300,93600,93800,94500,94800,95100,95300,95700,95900,96700,96800,97200,97400,97700,98000,98800,98900,99200,99500,99800,100000,100900,101000,101300,101500,101900,102100,102900,103300,103500,103700,104100,104300,105000,105300,105600,105800,106100,106400],
+  // Package price per guest count when guests book their own stay (same profit; couple's villa still included)
+  pricesNoStay: [29800,30200,30500,30800,31000,31300,31600,32000,32300,32500,32900,33100,33400,33800,34000,34400,34600,35000,35200,35600,35900,36100,36500,36700,37000,37400,37700,38000,38200,38500,38800,39100,39300,39600,39900,40100,40500,40700,40900,41300,41500,41900,42100,42300,42700,42900,43200,43500,43700,44000,44300,44700,45000,45400,45700,46100,46300,46800,47000,47500,47700,48200,48500,49000,49400,49800,50300,50600,51100,51500,51900,52300,52700,53100,53600,53900,54400,54700,55200,55700,56000,56300,56500,56700,56800,57000,57300,57400,57700,57800,58000,58200,58400,58600,58800,58900,59200,59300,59600,59800,59900,60100,60300,60600,60700,60800,61200,61300,61500,61600,61900,62100,62200,62600,62700,62800,63000,63200,63500,63600,63700,64100,64200,64400,64600,64700,65000,65100,65400,65600,65700,66000,66100,66400,66500,66700,66900,67000,67400,67500,67600,67800,68100,68300,68400,68500,68900,69000,69200,69500,69600,69800,69900,70300,70400,70500,70800,71000,71200,71300,71500,71800,71900,72200,72300,72400,72700,72900,73100,73300,73400,73700,73800,74100,74300,74400,74600,74800,75100,75200,75300],
+  minGuests: 20,
+  maxGuests: 200,
+  guestsPerSuite: 6,       // guests per apartment/villa
+  whatsapp: "972528344374",   // country code + number, digits only (not shown on the page)
+  email: "htnoam@gmail.com",
+  formEndpoint: "https://formspree.io/f/mjywwavr"   // Formspree forwards each enquiry to Noam's email
+};
+// =================================
+
+const $ = id => document.getElementById(id);
+const fmt = n => Math.round(n).toLocaleString("fr-FR").replace(/\s/g, "\u202f") + "\u00a0€";
+let lang = "fr";
+
+function setLang(l){
+  lang = l;
+  const root = document.documentElement;
+  root.setAttribute("data-lang", l);
+  root.lang = l;
+  root.dir = "ltr";
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.set === l));
+  update();
+}
+
+let guestsOwnStay = true;   // default: Wedding Package (guests book their own rooms)
+function priceFor(g){
+  return (guestsOwnStay ? CONFIG.pricesNoStay : CONFIG.prices)[g - CONFIG.minGuests] || 0;
+}
+
+function clamp(n){
+  if (isNaN(n)) n = CONFIG.minGuests;
+  return Math.min(CONFIG.maxGuests, Math.max(CONFIG.minGuests, Math.round(n)));
+}
+
+function quoteText(g, total){
+  return `Bonjour KAI EVENTS, je souhaite un devis pour un mariage casher à Chypre.\nInvités : ${g}\nPrix de la formule : ${fmt(total)}`;
+}
+
+function update(fromRange){
+  const raw = parseInt(fromRange ? $("guests-range").value : $("guests").value, 10);
+  const g = clamp(raw);
+  const total = priceFor(g);
+  $("guests-range").value = g;
+  if (fromRange || document.activeElement !== $("guests")) $("guests").value = g;
+  $("total").textContent = fmt(total);
+  $("count").textContent = g;
+  if ($("rooms")){ const apts = Math.ceil(Math.max(0, g - 2) / 6); $("rooms").textContent = guestsOwnStay ? "Villa des mariés incluse" : apts + (apts === 1 ? " appartement" : " appartements") + " + villa des mariés"; }
+  if ($("apts-n")) $("apts-n").textContent = Math.ceil(Math.max(0, g - 2) / 6);
+  if ($("price-label")) $("price-label").textContent = guestsOwnStay ? "Prix de la formule Mariage" : "Prix Mariage + hébergement des invités";
+  if ($("price-sub")){ $("price-sub").hidden = !guestsOwnStay; $("price-sub").textContent = "Vos invités réservent leurs propres chambres."; }
+  const hint = $("guest-hint");
+  if (!isNaN(raw) && raw !== g){
+    hint.className = "hint warn";
+    hint.textContent = raw > CONFIG.maxGuests
+        ? `Les formules vont jusqu’à ${CONFIG.maxGuests} invités. Pour un mariage plus grand, contactez-nous pour un devis sur mesure.`
+        : `Le calculateur couvre de ${CONFIG.minGuests} à ${CONFIG.maxGuests} invités. Pour un autre nombre, contactez-nous.`;
+  } else {
+    hint.className = "hint";
+    hint.textContent = "";
+  }
+  if (CONFIG.whatsapp && $("wa")){
+    $("wa").hidden = false;
+    $("wa").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(quoteText(g, total));
+  }
+  return {g, total};
+}
+
+$("guests").addEventListener("input", () => update(false));
+$("guests").addEventListener("change", () => { $("guests").value = clamp(parseInt($("guests").value,10)); update(false); });
+$("guests-range").addEventListener("input", () => update(true));
+// calculator use (secondary signal, not a lead): sent once per visit
+let calcUsed = false;
+["guests-range","guests","minus","plus","stay-own","stay-in"].forEach(id => $(id).addEventListener(id === "minus" || id === "plus" ? "click" : "change", () => { if (calcUsed) return; calcUsed = true; window.kaiTrack && kaiTrack("trackCustom", "CalculatorUse"); }));
+$("minus").addEventListener("click", () => { $("guests").value = clamp(parseInt($("guests").value,10) - 1); update(false); });
+$("plus").addEventListener("click", () => { $("guests").value = clamp(parseInt($("guests").value,10) + 1); update(false); });
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.set)));
+
+
+setLang("fr");
+
+// ===== Contact =====
+function waLink(text){ return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(text); }
+let enquiry = null;   // {g, total} carried from the calculator to the contact buttons
+function contactRefresh(){
+  let general = "Bonjour KAI EVENTS, j’aimerais en savoir plus sur un mariage casher à Chypre.";
+  if (enquiry) general = "Bonjour KAI EVENTS, je souhaite vérifier les disponibilités pour notre mariage casher à Chypre.\nInvités : " + enquiry.g + "\nPrix : " + fmt(enquiry.total) + "\nFormule : " + (enquiry.own ? "Formule Mariage (les invités réservent leurs chambres)" : "Mariage + hébergement des invités") + "\nDate souhaitée : ";
+  $("c-sel").hidden = !enquiry;
+  if (enquiry) $("c-sel").textContent = "Votre sélection : " + enquiry.g + " invités · " + fmt(enquiry.total) + " · " + (enquiry.own ? "Formule Mariage" : "Mariage + hébergement des invités");
+  $("c-wa").href = waLink(general); $("wa-float").href = waLink(general);
+  $("c-mail").href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent(enquiry ? "Mariage casher : " + enquiry.g + " invités" : "Mariage casher à Chypre") + (enquiry ? "&body=" + encodeURIComponent(general) : "");
+}
+document.querySelectorAll('input[name="stay"]').forEach(r => r.addEventListener("change", () => { guestsOwnStay = $("stay-own").checked; update(false); }));
+$("enquire").addEventListener("click", e => {
+  e.preventDefault();
+  const {g, total} = update(false); enquiry = {g, total, own: guestsOwnStay}; contactRefresh();
+  const smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const go = () => $("contact").scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+  go(); setTimeout(go, 900);   // re-aim once photos above have loaded and shifted the page
+});
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", contactRefresh));
+contactRefresh();
+
+// ===== Enquiry form =====
+const form = $("enquiry-form");
+if (!CONFIG.formEndpoint){ form.hidden = true; $("alt-label").textContent = "Écrivez-nous :"; }   // form shows once the delivery URL is set
+function fieldMsg(el, msg){
+  let m = el.parentElement.querySelector(".ef-msg");
+  if (!msg){ el.removeAttribute("aria-invalid"); if (m) m.remove(); return; }
+  el.setAttribute("aria-invalid", "true");
+  if (!m){ m = document.createElement("p"); m.className = "ef-msg"; m.id = el.id + "-msg"; el.parentElement.appendChild(m); el.setAttribute("aria-describedby", m.id); }
+  m.textContent = msg;
+}
+function validate(){
+  const checks = [
+    [$("f-name"), v => v.trim() ? "" : "Veuillez indiquer votre nom complet."],
+    [$("f-email"), v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? "" : "Veuillez indiquer une adresse e-mail valide."],
+    [$("f-guests"), v => (/^\d+$/.test(v.trim()) && +v > 0) ? "" : "Veuillez indiquer le nombre d’invités estimé."]
+  ];
+  let first = null;
+  checks.forEach(([el, test]) => { const msg = test(el.value); fieldMsg(el, msg); if (msg && !first) first = el; });
+  return first;
+}
+["f-name","f-email","f-guests"].forEach(id => $(id).addEventListener("input", () => { if ($(id).hasAttribute("aria-invalid")) validate(); }));
+function syncCalc(){
+  if (!enquiry) return;
+  if (!$("f-guests").value.trim()) $("f-guests").value = enquiry.g;   // never overwrite what the visitor typed
+  $("f-calc-guests").value = enquiry.g;
+  $("f-calc-price").value = fmt(enquiry.total);
+  $("f-calc-stay").value = enquiry.own ? "Formule Mariage (invités réservent leurs chambres)" : "Mariage + hébergement des invités";
+}
+$("enquire").addEventListener("click", syncCalc);
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  $("ef-error").hidden = true;
+  const bad = validate();
+  if (bad){ bad.focus(); return; }
+  const data = Object.fromEntries(new FormData(form).entries());
+  data.page = location.href;
+  const btn = $("ef-submit"), label = btn.textContent;
+  btn.disabled = true; btn.textContent = "Envoi…";
+  try {
+    if (!CONFIG.formEndpoint) throw new Error("not_configured");
+    if (!data.company){   // spam trap: bots fill the hidden field, people don't; bots get a silent "success"
+      const dash = v => (v && String(v).trim()) || "–";
+      const payload = {
+        _subject: "New wedding enquiry (KOSHER FR): " + data.name + ", " + data.guests + " guests",
+        "Source": "Kosher site (French)",
+        name: data.name, email: data.email,
+        "Phone": dash(data.phone), "Wedding year": dash(data.year), "Preferred date": dash(data.date), "Guests": data.guests,
+        "Budget": dash(data.budget), "Message": dash(data.message),
+        "Calculator guests": dash(data.calcGuests), "Calculator price": dash(data.calcPrice),
+        "Package": dash(data.calcStay), "Page": data.page
+      };
+      const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 20000);
+      const res = await fetch(CONFIG.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload), signal: ctrl.signal });
+      clearTimeout(t);
+      const out = await res.json().catch(() => ({}));
+      const ok = res.ok && out.ok === true;
+      if (!ok) throw new Error(out.message || "failed");
+      window.kaiTrack && kaiTrack("track", "Lead", { content_name: "Kosher FR wedding enquiry" });   // only after a confirmed real send
+    }
+    form.hidden = true;
+    $("ef-done").hidden = false;
+    $("ef-done").scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  } catch(err){
+    $("ef-error").textContent = "Désolé, votre demande n’a pas pu être envoyée. Vérifiez votre connexion et réessayez, ou écrivez-nous sur WhatsApp.";
+    $("ef-error").hidden = false;
+    btn.disabled = false; btn.textContent = label;
+  }
+});
+
+// ===== Phone: sticky "See your price" button, hidden while the calculator or contact is on screen
+(function(){
+  const bar = $("m-cta"); const seen = new Set();
+  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id)); bar.classList.toggle("off", seen.size > 0); }, { threshold: 0.15 });
+  ["top-hero","calculator","contact"].forEach(id => io.observe($(id)));
+})();
+
+// ===== Sticky menu: solid once past the hero, and highlight the section on screen
+(function(){
+  const bar = document.querySelector(".bar"), hero = $("top-hero");
+  const setStuck = () => bar.classList.toggle("stuck", hero.getBoundingClientRect().bottom < 80);
+  addEventListener("scroll", setStuck, { passive: true }); setStuck();
+  const links = [...document.querySelectorAll(".nav a")];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  links.forEach(a => { const t = document.querySelector(a.getAttribute("href")); if (t) io.observe(t); });
+})();
+</script>
+</body>
+</html>
