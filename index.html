@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" dir="ltr" data-lang="fr">
+<html lang="fr" dir="ltr" data-lang="fr" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -8,7 +8,7 @@
 <title>Mariage casher à Chypre | KAI Events</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&amp;family=Assistant:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
 /* Layout: full-bleed sunset hero, then a single calm column of sections on limestone, calculator as the one raised object */
 :root{
@@ -455,34 +455,118 @@ section.s{padding-block:clamp(64px,9vw,104px)}
 .consent .cb{display:flex;gap:8px}
 .consent button{font:inherit;font-weight:600;border-radius:999px;padding:8px 16px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink)}
 .consent button.ok{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+
+/* ===== luxe theme (matches weddings.kaiwedd.com) ===== */
+:root{--bg:#F7F5F2;--surface:#FFFFFF;--ink:#1A1A1A;--muted:#6B655C;--line:#E4DFD6;--accent:#A19273;--accent-ink:#FFFFFF;--sage:#A19273;--hero-ink:#FFFFFF;
+  --display:"Playfair Display",Georgia,serif;--body:"Montserrat",system-ui,sans-serif;--radius:2px;color-scheme:light}
+body{font-size:16px;font-weight:400;line-height:1.75}
+h1,h2,h3{font-weight:400;letter-spacing:-.2px}
+.btn{border-radius:0;font:500 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;padding:18px 34px}
+.btn:hover{transform:none;opacity:.88}
+.kicker,.eyebrow,.out-label,.incl-head,.d .n{font-weight:500;letter-spacing:.3em;font-size:11.5px;color:var(--accent)}
+.sh h2,.s h2{font-size:clamp(30px,4.2vw,46px)}
+.sh p{font-weight:300;font-size:16.5px}
+.sh .rule{width:40px}
+.logo{font-weight:400;letter-spacing:.32em;font-size:15px}
+.bar-cta{border:1px solid rgba(255,255,255,.7);color:#fff;text-decoration:none;font:500 11px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;padding:12px 18px;white-space:nowrap}
+@media (min-width:1000px){.bar.stuck{background:rgba(247,245,242,.97)}.bar.stuck .logo,.bar.stuck .nav a{color:var(--ink)}.bar.stuck .bar-cta{color:#fff;background:var(--accent);border-color:var(--accent)}.nav a.on{color:var(--accent)}}
+.nav{text-transform:uppercase;font-size:11.5px;letter-spacing:.2em}
+.hero{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:100svh!important;background:#222 url("img/hero.jpg") center 40%/cover no-repeat!important}
+.hero::before{content:""!important;display:block!important;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.28) 40%,rgba(0,0,0,.55))!important}
+.hero-img{display:none!important}
+.hero .wrap{margin:0 auto!important;max-width:860px!important;padding:110px 20px 80px!important}
+.hero h1,.hero .wrap h1{font-size:clamp(40px,6.2vw,72px)!important;font-weight:400;max-width:17ch!important;margin:20px auto 22px;text-shadow:none}
+.hero .eyebrow{color:#fff;opacity:.9}
+.hero p.lede{font-weight:300;font-size:17px;max-width:40ch!important;margin-inline:auto;line-height:1.9;text-shadow:none}
+.hero .ctas{justify-content:center;margin-top:36px}
+.hero-cta{box-shadow:none;padding:19px 36px;font-size:12px}
+.hero-sub{margin-top:14px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+.intro{max-width:720px;margin:0 auto;text-align:center}
+.intro p{font-weight:300;font-size:17px;color:var(--muted);margin-top:14px}
+.intro .big{font-family:var(--display);font-size:clamp(22px,2.6vw,28px);color:var(--ink);line-height:1.5;margin-top:22px}
+.intro .sh{margin-bottom:0}
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 34px;margin-top:10px}
+.pillar{border-top:1px solid var(--accent);padding-top:22px}
+.pillar .num{font-size:12px;letter-spacing:.24em;color:var(--accent);font-weight:500}
+.pillar h3{font-size:22px;margin:12px 0 10px}
+.pillar p{font-size:15px;font-weight:300;color:var(--muted)}
+@media (max-width:860px){.pillars{grid-template-columns:1fr 1fr;gap:34px 24px}}
+@media (max-width:520px){.pillars{grid-template-columns:1fr}}
+.all-kosher{text-align:center;margin-top:46px;font-family:var(--display);font-style:italic;font-size:clamp(20px,2.4vw,26px)}
+.calc,.u,.ef,.buyout,.resort-img,.photos4 img{border-radius:2px!important}
+.calc{box-shadow:0 30px 60px -45px rgba(0,0,0,.35)}
+.calc-out{background:#1A1A1A}
+.total{font-family:var(--display);font-weight:400}
+.stay-seg,.stay-seg span,.stepper button,.stepper input{border-radius:0}
+.incl{background:#1A1A1A;border-radius:2px}
+.u h3,.d h3{font-size:24px}
+.u-tag{border-radius:0;letter-spacing:.14em;font-weight:500}
+.quote{background:#1A1A1A;color:#fff;text-align:center;padding-block:clamp(70px,10vw,120px)}
+.quote p{font-family:var(--display);font-size:clamp(24px,3.4vw,38px);line-height:1.4;max-width:24ch;margin:0 auto}
+.quote small{display:block;margin-top:22px;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.why div{text-align:center}
+.why b{display:block;font:400 30px/1 var(--display);color:var(--accent);margin-bottom:14px}
+.why h3{font:500 12px/1.4 var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.why p{font-size:15px;font-weight:300;color:var(--muted)}
+@media (max-width:860px){.why{grid-template-columns:1fr 1fr}}
+.faq{max-width:760px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{font:400 19px/1.4 var(--display)}
+.faq details p{padding-bottom:18px;color:var(--muted);font-weight:300}
+.ef input,.ef select,.ef textarea{border-radius:0}
+.m-cta{border-radius:0!important;font:500 12px/1 var(--body)!important;letter-spacing:.2em;text-transform:uppercase}
+@media (max-width:640px){.bar-cta{display:none}}
+footer .wrap{justify-content:center;flex-direction:column;align-items:center;text-align:center}
 </style>
 </head>
 <body>
 
 <header class="bar"><div class="wrap"><a class="logo" href="#top">KAI EVENTS</a>
-<nav class="nav" aria-label="Sections"><a href="#resort">Le resort</a><a href="#calculator">Prix</a><a href="#stay">Votre séjour</a><a href="#wedding">Le mariage</a><a href="#contact">Contact</a></nav></div></header>
+<nav class="nav" aria-label="Sections"><a href="#casher">Le casher</a><a href="#calculator">Prix</a><a href="#wedding">Le mariage</a><a href="#stay">Séjour</a><a href="#faq">Questions</a></nav>
+<a class="bar-cta" href="#contact">Nous contacter</a></div></header>
 <main id="top">
 <section class="hero" id="top-hero">
-<img class="hero-img" src="img/hero.jpg" alt="Les mariés sous une arche fleurie au bord de la mer">
+<img class="hero-img" src="img/hero.jpg" alt="">
 <div class="wrap">
-<div class="eyebrow">Mariage casher · Chypre 2027 &amp; 2028</div>
-<h1>Votre mariage casher les pieds dans le sable à Chypre</h1>
-<p class="lede">Trois jours inoubliables avec vos proches, sur une plage privée de la Méditerranée. Traiteur casher, rabbin et surveillant de cacheroute : nous nous occupons de tout.</p>
-<div class="ctas"><a class="btn btn-primary hero-cta" href="#calculator">Calculez le prix de votre mariage</a></div>
+<div class="eyebrow">Mariage casher · Chypre · 2027 &amp; 2028</div>
+<h1>Votre mariage casher, les pieds dans le sable</h1>
+<p class="lede">Traiteur casher. Rabbin et surveillant de cacheroute.<br>Une plage privée sur la Méditerranée.<br>Tout est pris en charge.</p>
+<div class="ctas"><a class="btn btn-primary hero-cta" href="#calculator">Calculer le prix de mon mariage</a></div>
+<p class="hero-sub">Une équipe qui parle français</p>
 </div>
 </section>
 
 <section class="s" id="resort">
 <div class="wrap">
-<div class="sh"><div class="kicker">Le resort</div><h2>Une plage privée sur la côte chypriote</h2><div class="rule"></div><p>Des appartements et villas de luxe autour d’une grande piscine, avec une plage privée pour la cérémonie et la fête.</p></div>
-<div class="resort-img"><img src="img/resort.jpg" alt="Vue aérienne du resort en bord de mer, de ses villas et de sa plage privée" loading="lazy"></div>
+<div class="intro">
+<div class="kicker">Mariage casher à Chypre</div>
+<h2>Votre mariage. Entièrement casher.</h2>
+<div class="sh"><div class="rule"></div></div>
+<p>Organiser un mariage casher à l’étranger ne devrait pas être compliqué. Nous nous occupons de chaque détail, pour que vous profitiez pleinement de chaque instant.</p>
+<p class="big">Un resort en bord de mer, rien que pour vous et vos invités.</p>
+</div>
+<div class="resort-img" style="margin-top:44px"><img src="img/resort.jpg" alt="Vue aérienne du resort en bord de mer, de ses villas et de sa plage privée" loading="lazy"></div>
 <div class="facts3"><div><b>20 min</b><span>de l’aéroport de Larnaca</span></div><div><b>Plage privée</b><span>et grande piscine</span></div><div><b>Jusqu’à 200</b><span>invités sur la plage</span></div><div><b>Privatisation</b><span>tout le resort pour vous</span></div></div>
 </div>
 </section>
 
-<section class="s alt" id="calculator">
+<section class="s alt" id="casher">
 <div class="wrap">
-<div class="sh"><div class="kicker">Votre prix</div><h2>Combien coûtera votre mariage ?</h2><div class="rule"></div><p>Votre mariage complet, avec traiteur casher, hébergement, animation et organisation professionnelle.</p></div>
+<div class="sh"><div class="kicker">La cacheroute</div><h2>Casher, du premier au dernier plat</h2><div class="rule"></div></div>
+<div class="pillars">
+<div class="pillar"><div class="num">01</div><h3>Traiteur casher</h3><p>Le dîner de mariage et tous les repas préparés par notre traiteur casher.</p></div>
+<div class="pillar"><div class="num">02</div><h3>Rabbin</h3><p>Un rabbin pour votre cérémonie.</p></div>
+<div class="pillar"><div class="num">03</div><h3>Surveillant de cacheroute</h3><p>Un machguia’h veille sur la cacheroute.</p></div>
+<div class="pillar"><div class="num">04</div><h3>Houppa face à la mer</h3><p>Votre cérémonie sous la houppa, sur la plage privée.</p></div>
+</div>
+<p class="all-kosher">Tout peut être casher. Il suffit de nous le demander.</p>
+</div>
+</section>
+
+<section class="s" id="calculator">
+<div class="wrap">
+<div class="sh"><div class="kicker">Votre prix</div><h2>Combien coûtera votre mariage ?</h2><div class="rule"></div><p>Votre mariage complet : traiteur casher, hébergement, animation et organisation.</p></div>
 <div class="calc">
 <div class="calc-in">
 <fieldset class="stay-opt"><legend class="field-label">Choisissez votre formule</legend>
@@ -507,6 +591,32 @@ section.s{padding-block:clamp(64px,9vw,104px)}
 </div>
 </section>
 
+<section class="s alt" id="wedding">
+<div class="wrap">
+<div class="sh"><div class="kicker">Le mariage</div><h2>Trois jours, tout est pris en charge</h2><div class="rule"></div><p>De votre arrivée jusqu’à la dernière danse, nous organisons chaque détail.</p></div>
+<div class="days3">
+<div class="d"><div class="n">Jour 1</div><h3>Arrivée</h3><ul><li>Transfert de groupe depuis l’aéroport</li><li>Installation dans vos appartements et votre villa</li><li>Soirée libre au resort</li></ul></div>
+<div class="d"><div class="n">Jour 2</div><h3>Le mariage</h3><ul><li>Coiffure et maquillage de la mariée</li><li>Photographe, jusqu’à 8 heures</li><li>Cérémonie sous la houppa face à la mer</li><li>Dîner casher</li><li>Boissons pendant 6 heures</li><li>DJ, musique jusqu’à 23h30</li></ul></div>
+<div class="d"><div class="n">Jour 3</div><h3>Départ</h3><ul><li>Petit-déjeuner au resort</li><li>Transfert de groupe vers l’aéroport</li></ul></div>
+</div>
+<div class="incl">
+<div class="incl-head">Inclus dans votre prix</div>
+<div class="incl-grid"><div><b>Traiteur casher</b><span>Avec rabbin et surveillant de cacheroute</span></div><div><b>2 nuits</b><span>Villa des mariés incluse. Appartements des invités inclus avec la formule Mariage + hébergement.</span></div><div><b>Petit-déjeuner</b><span>Chaque matin au resort</span></div><div><b>DJ</b><span>Pour la soirée du mariage</span></div><div><b>Photographe</b><span>Le jour du mariage, jusqu’à 8 heures</span></div><div><b>Coiffure &amp; maquillage</b><span>Pour la mariée</span></div><div><b>Décoration</b><span>Tables et cérémonie</span></div><div><b>Son &amp; lumière</b><span>Pour la cérémonie et la fête</span></div></div>
+</div>
+<div class="photos4">
+<img src="img/lights.jpg" alt="Dîner de mariage sous les guirlandes lumineuses" loading="lazy">
+<img src="img/arch.jpg" alt="Allée de cérémonie sur la plage face à la mer" loading="lazy">
+<img src="img/table.jpg" alt="Table de mariage avec des fleurs blanches" loading="lazy">
+<img src="img/beach-table.jpg" alt="Table de dîner sur la plage avec des fleurs" loading="lazy">
+<img src="img/garden.jpg" alt="Longue table dans le jardin au bord de la mer" loading="lazy">
+</div>
+</div>
+</section>
+
+<section class="quote">
+<div class="wrap"><p>« Vous profitez de chaque instant. Nous nous occupons de tout le reste. »</p><small>KAI Events</small></div>
+</section>
+
 <section class="s" id="stay">
 <div class="wrap">
 <div class="sh"><div class="kicker">Hébergement</div><h2>Votre séjour au bord de la mer</h2><div class="rule"></div><p>Vos invités séjournent dans des appartements de luxe. Vous deux, dans une villa vue mer avec piscine privée.</p></div>
@@ -518,32 +628,34 @@ section.s{padding-block:clamp(64px,9vw,104px)}
 </div>
 </section>
 
-<section class="s alt" id="wedding">
+<section class="s alt">
 <div class="wrap">
-<div class="sh"><div class="kicker">Le mariage</div><h2>Trois jours, entièrement casher, tout est pris en charge</h2><div class="rule"></div><p>De votre arrivée jusqu’à la dernière danse, nous organisons chaque détail, avec traiteur casher, rabbin et surveillant de cacheroute.</p></div>
-<div class="days3">
-<div class="d"><div class="n">Jour 1</div><h3>Arrivée</h3><ul><li>Transfert de groupe depuis l’aéroport</li><li>Installation dans vos appartements et votre villa</li><li>Soirée libre au resort</li></ul></div>
-<div class="d"><div class="n">Jour 2</div><h3>Le mariage</h3><ul><li>Coiffure et maquillage de la mariée</li><li>Photographe, jusqu’à 8 heures</li><li>Cérémonie sous la houppa face à la mer</li><li>Dîner casher</li><li>Boissons pendant 6 heures</li><li>DJ, musique jusqu’à 23h30</li></ul></div>
-<div class="d"><div class="n">Jour 3</div><h3>Départ</h3><ul><li>Petit-déjeuner au resort</li><li>Transfert de groupe vers l’aéroport</li></ul></div>
+<div class="sh"><div class="kicker">Pourquoi KAI Events</div><h2>L’esprit tranquille, du premier échange au jour J</h2><div class="rule"></div></div>
+<div class="why">
+<div><b>01</b><h3>En français</h3><p>Nous vous accompagnons en français, du premier message au jour J.</p></div>
+<div><b>02</b><h3>Entièrement casher</h3><p>Traiteur, rabbin et surveillant de cacheroute, tout est organisé.</p></div>
+<div><b>03</b><h3>Tout est géré</h3><p>Organisation, logistique, transferts et coordination, de bout en bout.</p></div>
+<div><b>04</b><h3>Présents sur place</h3><p>Notre équipe est avec vous pendant tout le séjour.</p></div>
 </div>
-<div class="incl">
-<div class="incl-head">Inclus dans votre prix</div>
-<div class="incl-grid"><div><b>Traiteur casher</b><span>Avec rabbin et surveillant de cacheroute</span></div><div><b>2 nuits</b><span>Villa des mariés incluse. Appartements des invités inclus avec la formule Mariage + hébergement. Avec la formule Mariage, les invités réservent leurs chambres.</span></div><div><b>Petit-déjeuner</b><span>Chaque matin au resort</span></div><div><b>DJ</b><span>Pour la soirée du mariage</span></div><div><b>Photographe</b><span>Le jour du mariage, jusqu’à 8 heures</span></div><div><b>Coiffure &amp; maquillage</b><span>Pour la mariée</span></div><div><b>Décoration</b><span>Tables et cérémonie</span></div><div><b>Son &amp; lumière</b><span>Pour la cérémonie et la fête</span></div></div>
-</div>
-<div class="photos4">
-<img src="img/lights.jpg" alt="Dîner de mariage sous les guirlandes lumineuses" loading="lazy">
-<img src="img/arch.jpg" alt="Allée de cérémonie sur la plage face à la mer" loading="lazy">
-<img src="img/table.jpg" alt="Table de mariage avec des fleurs blanches" loading="lazy">
-<img src="img/beach-table.jpg" alt="Table de dîner sur la plage avec des fleurs" loading="lazy">
-<img src="img/garden.jpg" alt="Longue table dans le jardin au bord de la mer" loading="lazy">
-</div>
-<p class="addon"><b>Une équipe qui parle français.</b> Nous vous accompagnons en français, de la première question jusqu’au jour J.</p>
 </div>
 </section>
 
-<section class="s" id="contact">
+<section class="s" id="faq">
 <div class="wrap">
-<div class="sh"><div class="kicker">Contact</div><h2>Organisons votre mariage casher à Chypre</h2><div class="rule"></div><p>KAI Events organise et produit des mariages à destination, avec un accompagnement personnel dès le premier jour et notre équipe présente pendant tout le séjour. Parlez-nous de votre projet.</p></div>
+<div class="sh"><div class="kicker">Questions</div><h2>Vos questions</h2><div class="rule"></div></div>
+<div class="faq">
+<details><summary>Le mariage est-il entièrement casher ?</summary><p>Oui. Le traiteur est casher, un rabbin est présent pour la cérémonie et un surveillant de cacheroute (machguia’h) veille sur tout. Tout peut être casher.</p></details>
+<details><summary>Parlez-vous français ?</summary><p>Oui. Nous répondons en français et vous accompagnons en français tout au long de l’organisation.</p></details>
+<details><summary>Combien d’invités pouvez-vous accueillir ?</summary><p>De 20 à 200 invités sur la plage. Pour un mariage plus grand, contactez-nous pour un devis sur mesure.</p></details>
+<details><summary>Pour quelles dates ?</summary><p>Nous organisons des mariages en 2027 et 2028. Écrivez-nous pour vérifier les disponibilités.</p></details>
+<details><summary>Le resort peut-il être privatisé ?</summary><p>Oui, pour les grands mariages, le resort peut être privatisé pour vous et vos invités.</p></details>
+</div>
+</div>
+</section>
+
+<section class="s alt" id="contact">
+<div class="wrap">
+<div class="sh"><div class="kicker">Contact</div><h2>Organisons votre mariage casher</h2><div class="rule"></div><p>Parlez-nous de votre projet. Nous vous répondons personnellement, en français.</p></div>
 <p class="contact-sel" hidden id="c-sel"></p>
 <form class="ef" id="enquiry-form" novalidate>
 <div class="ef-grid">
@@ -553,7 +665,7 @@ section.s{padding-block:clamp(64px,9vw,104px)}
 <div class="ef-field"><label for="f-year">Année du mariage <span class="opt">(facultatif)</span></label><select id="f-year" name="year"><option value="">Choisissez une année</option><option>2027</option><option>2028</option><option>Pas encore décidé</option></select></div>
 <div class="ef-field"><label for="f-date">Date souhaitée <span class="opt">(facultatif)</span></label><input id="f-date" name="date" type="date"></div>
 <div class="ef-field"><label for="f-guests">Nombre d’invités estimé <span class="req">*</span></label><input id="f-guests" name="guests" type="number" inputmode="numeric" min="1" step="1" required></div>
-<div class="ef-field"><label for="f-budget">Budget estimé <span class="opt">(facultatif)</span></label><select id="f-budget" name="budget"><option value="">Choisissez une fourchette</option><option>Moins de 30 000 €</option><option>30 000–40 000 €</option><option>40 000–50 000 €</option><option>50 000–70 000 €</option><option>Plus de 70 000 €</option><option>Pas encore décidé</option></select></div>
+<div class="ef-field"><label for="f-budget">Budget estimé <span class="opt">(facultatif)</span></label><select id="f-budget" name="budget"><option value="">Choisissez une fourchette</option><option>Moins de 40 000 €</option><option>40 000–55 000 €</option><option>55 000–70 000 €</option><option>70 000–90 000 €</option><option>Plus de 90 000 €</option><option>Pas encore décidé</option></select></div>
 <div class="ef-field ef-wide"><label for="f-message">Informations complémentaires <span class="opt">(facultatif)</span></label><textarea id="f-message" name="message" rows="4"></textarea></div>
 </div>
 <input type="hidden" id="f-calc-guests" name="calcGuests">
@@ -561,7 +673,7 @@ section.s{padding-block:clamp(64px,9vw,104px)}
 <input type="hidden" id="f-calc-stay" name="calcStay">
 <div class="ef-trap" aria-hidden="true"><label for="f-company">Société</label><input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
 <p class="ef-error" id="ef-error" role="alert" hidden></p>
-<button class="btn btn-primary ef-submit" id="ef-submit" type="submit">Recevoir votre proposition</button>
+<button class="btn btn-primary ef-submit" id="ef-submit" type="submit">Recevoir ma proposition</button>
 </form>
 <div class="ef-done" id="ef-done" role="status" hidden><p>Merci pour votre demande ! Nous avons bien reçu vos informations et vous répondrons très vite.</p></div>
 <div class="contact-alt"><span id="alt-label">Vous préférez discuter ?</span>
@@ -572,8 +684,8 @@ section.s{padding-block:clamp(64px,9vw,104px)}
 </section>
 </main>
 <a aria-label="WhatsApp" class="wa-float" href="#" id="wa-float" rel="noopener" target="_blank"><svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22"><path d="M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.6L5 21l4.3-2.2c.9.2 1.8.3 2.7.3 5 0 9-3.6 9-8s-4-8-9-8z" fill="currentColor"></path></svg><span>WhatsApp</span></a>
-<a class="m-cta" href="#calculator" id="m-cta">Voir le prix de votre mariage</a>
-<footer><div class="wrap"><span class="logo">KAI EVENTS</span><span>Mariages casher à Chypre</span></div></footer>
+<a class="m-cta" href="#calculator" id="m-cta">Voir le prix de mon mariage</a>
+<footer><div class="wrap"><span class="logo" style="color:var(--ink)">KAI EVENTS</span><span>Mariages casher à Chypre</span></div></footer>
 <div class="consent" id="consent" role="dialog" aria-label="Cookies" hidden><p>Nous utilisons des cookies pour mesurer l’efficacité de nos publicités. Vous pouvez les accepter ou les refuser.</p><div class="cb"><button type="button" id="consent-no">Refuser</button><button type="button" class="ok" id="consent-yes">Accepter</button></div></div>
 <script>
 // ===== Meta Pixel: loads only after the visitor accepts cookies =====
